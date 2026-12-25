@@ -45,7 +45,7 @@ final class Uuid2 extends BaseUuid
     /**
      * Set default values for UUIDv2 generation.
      *
-     * @param DceDomain|int|null $localDomain The local domain
+     * @param DceDomain|int|null $localDomain The local domain, {@see DceDomain::Person} if null
      * @param int<0, 4294967295>|null $localIdentifier The local identifier
      * @param int<0, 281474976710655>|non-empty-string|null $node The node
      * @param int|null $clockSeq The clock sequence
@@ -56,7 +56,7 @@ final class Uuid2 extends BaseUuid
         int|string|null $node,
         ?int $clockSeq,
     ): void {
-        self::$defaultLocalDomain = $localDomain;
+        self::$defaultLocalDomain = $localDomain ?? DceDomain::Person;
         self::$defaultLocalIdentifier = $localIdentifier;
         self::$defaultNode = $node;
         self::$defaultClockSeq = $clockSeq;
