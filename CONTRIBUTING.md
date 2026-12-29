@@ -1,5 +1,5 @@
 # Contributing
-Feel free to contribute to the development of the Cycle ORM Entity Behavior UUID.
+Feel free to contribute to the development of the Cycle ORM Entity Behavior Identifier.
 Please make sure that the following requirements are satisfied before submitting your pull request:
 
 * KISS
@@ -7,7 +7,7 @@ Please make sure that the following requirements are satisfied before submitting
 * `declare(strict_types=1);` is mandatory
 * Your code must include tests
 
-> Use our discord server to check for the advice or suggestion https://discord.gg/FZ9BCWg
+> Use our discord server to check for the advice or suggestion https://discord.gg/spiralphp
 
 ## Testing Cycle ORM Entity Behavior Identifier
 Tests run on [Testo](https://github.com/php-testo/testo) through the `cycle/testing` harness: `tests/Unit` needs no
@@ -34,9 +34,9 @@ composer db:down
 If you want to help but don't know where to start:
 
 * TODOs
-* Updating to latest dev-dependencies (PHPUnit, Mockery, etc)
+* Updating to latest dev-dependencies
 * Quality recommendations and improvements
-* Check [Open Issues](https://github.com/cycle/entity-behavior-uuid/issues)
+* Check [Open Issues](https://github.com/cycle/entity-behavior-identifier/issues)
 * More tests are always welcome
 * Typos
 
@@ -45,13 +45,12 @@ Feel free to propose any ideas related to architecture, docs (___docs are never 
 > Original guide author is not a native English speaker, feel free to create PR for any text corrections.
 
 ## Critical/Security Issues
-If you found something which shouldn't be there or a bug which opens a security hole please let me know immediately by email
-[team@spiralscout.com](mailto:team@spiralscout.com)
+Please report a vulnerability privately through [GitHub security advisories](https://github.com/cycle/entity-behavior-identifier/security/advisories/new), not in a public issue.
 
 ## Official Support
-Cycle ORM Entity Behavior UUID are maintained by [Spiral Scout](https://spiralscout.com/).
+Cycle ORM Entity Behavior Identifier is maintained by [Spiral Scout](https://spiralscout.com/).
 
 For commercial support please contact team@spiralscout.com.
 
 ## Licensing
-Cycle ORM Entity Behavior UUID will remain under [MIT license](/LICENSE) indefinitely.
+Cycle ORM Entity Behavior Identifier will remain under [MIT license](/LICENSE) indefinitely.
