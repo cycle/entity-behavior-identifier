@@ -12,7 +12,6 @@
     resolveFromConfigFile="false"
     findUnusedCode="false"
     findUnusedBaselineEntry="true"
-    errorBaseline="vendor-bin/psalm/psalm-baseline.xml"
 >
     <projectFiles>
         <directory name="src" />
