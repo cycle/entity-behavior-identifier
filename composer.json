@@ -59,6 +59,7 @@
         "bamarni/composer-bin-plugin": "^1.8",
         "buggregator/trap": "^1.20",
         "cycle/annotated": "^4.7",
+        "cycle/database": "^2.25",
         "cycle/testing": "^1.0",
         "doctrine/annotations": "^2.0.2",
         "llm/skills": "^1.20",
@@ -103,6 +104,10 @@
             "testo --suite=Feature/MariaDB"
         ],
         "test:mysql": "testo --suite=Feature/MySQL",
+        "test:oracle": [
+            "@putenv DB_DRIVERS=oracle",
+            "testo --suite=Feature/Oracle"
+        ],
         "test:postgres": "testo --suite=Feature/Postgres",
         "test:report": "testo --log-junit=.report/junit.xml --coverage-clover=.report/coverage-clover.xml --coverage-cobertura=.report/coverage-cobertura.xml",
         "test:sqlite": "testo --suite=Feature/SQLite",
