@@ -17,7 +17,7 @@
 
 [![Psalm Level](https://shepherd.dev/github/cycle/entity-behavior-identifier/level.svg)](https://shepherd.dev/github/cycle/entity-behavior-identifier)
 [![Type Coverage](https://shepherd.dev/github/cycle/entity-behavior-identifier/coverage.svg)](https://shepherd.dev/github/cycle/entity-behavior-identifier)
-[![Codecov](https://codecov.io/gh/cycle/entity-behavior-identifier/branch/1.x/graph/badge.svg)](https://codecov.io/gh/cycle/entity-behavior-identifier)
+[![Codecov](https://codecov.io/gh/cycle/entity-behavior-identifier/branch/1.x/graph/badge.svg)](https://app.codecov.io/gh/cycle/entity-behavior-identifier/tree/1.x)
 [![Mutation testing badge](https://img.shields.io/endpoint?style=flat-square&url=https%3A%2F%2Fbadge-api.stryker-mutator.io%2Fgithub.com%2Fcycle%2Fentity-behavior-identifier%2F1.x)](https://dashboard.stryker-mutator.io/reports/github.com/cycle/entity-behavior-identifier/1.x)
 
 </div>
@@ -73,7 +73,7 @@ use Ramsey\Identifier\Snowflake;
 #[Identifier\SnowflakeGeneric(field: 'id')]
 class User
 {
-    #[Column(type: 'id', primary: true)]
+    #[Column(type: 'snowflake', primary: true)]
     public Snowflake $id;
 }
 ```
@@ -91,7 +91,7 @@ use Ramsey\Identifier\Snowflake;
 #[Identifier\SnowflakeDiscord(field: 'id')]
 class User
 {
-    #[Column(type: 'id', primary: true)]
+    #[Column(type: 'snowflake', primary: true)]
     public Snowflake $id;
 }
 ```
@@ -109,7 +109,7 @@ use Ramsey\Identifier\Snowflake;
 #[Identifier\SnowflakeInstagram(field: 'id')]
 class User
 {
-    #[Column(type: 'id', primary: true)]
+    #[Column(type: 'snowflake', primary: true)]
     public Snowflake $id;
 }
 ```
@@ -127,7 +127,7 @@ use Ramsey\Identifier\Snowflake;
 #[Identifier\SnowflakeMastodon(field: 'id')]
 class User
 {
-    #[Column(type: 'id', primary: true)]
+    #[Column(type: 'snowflake', primary: true)]
     public Snowflake $id;
 }
 ```
@@ -145,7 +145,7 @@ use Ramsey\Identifier\Snowflake;
 #[Identifier\SnowflakeTwitter(field: 'id')]
 class User
 {
-    #[Column(type: 'id', primary: true)]
+    #[Column(type: 'snowflake', primary: true)]
     public Snowflake $id;
 }
 ```
