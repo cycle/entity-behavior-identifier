@@ -8,6 +8,7 @@ use Cycle\ORM\Entity\Behavior\Dispatcher\ListenerProvider;
 use Cycle\ORM\Entity\Behavior\Identifier\Listener\Uuid5 as Listener;
 use Cycle\ORM\Entity\Behavior\Identifier\Uuid5;
 use Cycle\ORM\SchemaInterface;
+use Ramsey\Identifier\Uuid\NamespaceId;
 use Testo\Assert;
 use Testo\Data\DataProvider;
 use Testo\Lifecycle\AfterTest;
@@ -82,6 +83,22 @@ final class Uuid5Test
                 ],
             ],
             ['custom_uuid', null, 'foo', 'bar', true],
+        ];
+        yield [
+            [
+                SchemaInterface::LISTENERS => [
+                    [
+                        ListenerProvider::DEFINITION_CLASS => Listener::class,
+                        ListenerProvider::DEFINITION_ARGS => [
+                            'field' => 'uuid',
+                            'namespace' => '6ba7b811-9dad-11d1-80b4-00c04fd430c8',
+                            'name' => 'bar',
+                            'nullable' => false,
+                        ],
+                    ],
+                ],
+            ],
+            ['uuid', null, NamespaceId::Url, 'bar'],
         ];
     }
 
