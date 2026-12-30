@@ -78,7 +78,7 @@ final class Uuid5 extends BaseUuid
     {
         return [
             'field' => $this->field,
-            'namespace' => $this->namespace,
+            'namespace' => $this->namespace instanceof NamespaceId ? $this->namespace->uuid()->toString() : $this->namespace,
             'name' => $this->name,
             'nullable' => $this->nullable,
         ];
