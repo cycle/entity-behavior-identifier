@@ -63,7 +63,7 @@
     "require": {
         "php": ">=8.2",
         "cycle/entity-behavior": "^1.8",
-        "ramsey/identifier": "^0.1"
+        "ramsey/identifier": "^0.1 || ^0.2 || ^0.3"
     },
     "require-dev": {
         "bamarni/composer-bin-plugin": "^1.8",

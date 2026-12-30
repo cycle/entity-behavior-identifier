@@ -39,7 +39,7 @@ composer require cycle/entity-behavior-identifier
 [![License](https://img.shields.io/packagist/l/cycle/entity-behavior-identifier.svg?style=flat-square)](LICENSE)
 [![Total Downloads](https://img.shields.io/packagist/dt/cycle/entity-behavior-identifier.svg?style=flat-square)](https://packagist.org/packages/cycle/entity-behavior-identifier/stats)
 
-Requires PHP 8.2+ (a requirement of `ramsey/identifier`).
+Requires PHP 8.2+. `ramsey/identifier` 0.1, 0.2 and 0.3 are supported; 0.2 and later need PHP 8.3+.
 
 ## Usage
 

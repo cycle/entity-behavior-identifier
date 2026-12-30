@@ -130,7 +130,7 @@ final class ListenerTest extends IdentifierTestCase
         Assert::same($data->uuid->getDateTime()->format('Y-m-d H:i:s.v P'), $expectedDate);
         Assert::same($data->ulid->getDateTime()->format('Y-m-d H:i:s.v P'), $expectedDate);
         Assert::same($data->snowflake->getDateTime()->format('Y-m-d H:i:s.v P'), $expectedDate);
-        Assert::true($data->uuid->equals($data->ulid));
+        Assert::true($data->uuid->equals($data->ulid->toUuid()));
         Assert::false($data->uuid->equals($data->snowflake));
     }
 
