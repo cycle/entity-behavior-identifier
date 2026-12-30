@@ -1,5 +1,22 @@
 # Changelog
 
+## [0.2.0](https://github.com/cycle/entity-behavior-identifier/compare/0.1.2...0.2.0) (2026-12-30)
+
+
+### Features
+
+* support ramsey/identifier 0.2 and 0.3 ([#33](https://github.com/cycle/entity-behavior-identifier/issues/33)) ([d79eea9](https://github.com/cycle/entity-behavior-identifier/commit/d79eea96b6d499b6f2d227b0aa4fba302ba3084c))
+
+
+### Documentation
+
+* fix the Snowflake column type and stale links ([#29](https://github.com/cycle/entity-behavior-identifier/issues/29)) ([ccf0dbe](https://github.com/cycle/entity-behavior-identifier/commit/ccf0dbe75086a97af21dd7b0e7407499d2eb6fa5))
+
+
+### Code Refactoring
+
+* move to Psalm 7.58 and empty the baseline ([#28](https://github.com/cycle/entity-behavior-identifier/issues/28)) ([c3f1b09](https://github.com/cycle/entity-behavior-identifier/commit/c3f1b09b5790d07df70d8bdb32a400e254ac302c))
+
 ## [0.1.2](https://github.com/cycle/entity-behavior-identifier/compare/0.1.1...0.1.2) (2026-12-25)
 
 
